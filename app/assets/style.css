@@ -1,0 +1,27 @@
+body {
+  background-color: #050b1a;
+  color: #e0f7fa;
+}
+h1, h2, h3 {
+  color: #00ffb3;
+  text-shadow: 0 0 10px #00ffb3;
+}
+.stButton>button {
+  background: linear-gradient(90deg, #00ffb3, #00d9ff);
+  color: black;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 0 15px #00ffb3;
+  transition: 0.3s;
+}
+.stButton>button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00ffb3;
+}
+.stSuccess {
+  background-color: rgba(0, 255, 179, 0.08);
+  border-left: 3px solid #00ffb3;
+}
+.stProgress .st-bo {
+  background-color: #00ffb3 !important;
+}

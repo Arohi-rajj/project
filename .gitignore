@@ -1,0 +1,29 @@
+# Ignore virtual environments
+venv/
+.env/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Streamlit cache
+.streamlit/
+
+# Model/data files (optional)
+*.pkl
+*.csv
+*.json
